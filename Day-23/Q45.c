@@ -13,3 +13,22 @@ Output 2:
 Approximate sum: 2.22
 
 */
+
+#include <stdio.h>
+
+int main()
+{
+    int n, i;
+    float sum = 0;
+
+    scanf("%d", &n);
+
+    for(i = 1; i <= n; i++)
+    {
+        sum = sum + (float)(2*i) / (4*i-1);
+    }
+
+    printf("Approximate sum: %.2f", sum);
+
+    return 0;
+}
